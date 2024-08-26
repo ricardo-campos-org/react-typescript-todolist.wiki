@@ -42,6 +42,11 @@ What's a Note look like?
 - One or more links
 - One or more Tags
 
+Design System
+- React + Bootstrap CSS v5
+- **Storybook (kind of):** https://react-bootstrap.netlify.app/
+- **Bootstrap Design System:** https://getbootstrap.com/docs/5.3/getting-started/introduction/
+
 Primary colour:
 - Light green
 - Hex #61cd8d
