@@ -1,14 +1,16 @@
-This page provides all description and technical details of the TaskNote functioning.
+This page provides all description and technical details of the TaskNote app.
 
-# TaskNote App
+In a nutshell, I'm looking for really simple, clean and minimal pages. The app aims to be used in **Desktop** and **Mobile** web browsers. 
+
+# The TaskNote App summary
 
 ## Pages
 
 - Landing
 - Login
-- Signup
+- Signup (could be very similar to login)
 - Home
-- Task and Notes management through modal in the Home (Add/Edit/Delete/Mark as complete)
+- Task and Notes management through modal in the Home page (Add/Edit/Delete/Mark as complete)
 
 ## Landing
 Simple page with brief description. White background, no background images. Login button and sign in button.
