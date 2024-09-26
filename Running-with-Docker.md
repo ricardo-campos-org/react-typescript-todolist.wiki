@@ -4,8 +4,14 @@ Here's how you can build both server and client.
 
 ```sh
 docker build -t client ./client
-docker build -t server ./server
+docker build -t server ./java-api
 ```
+
+If you run into issues on client, try this:
+```sh
+docker build --pull -t client ./client
+```
+
 # Run steps
 
 Take these steps to run from the Docker image.
