@@ -22,7 +22,6 @@ docker run -d --rm \
   -e POSTGRES_DB=tasknote \
   -e POSTGRES_USER=tasknoteuser \
   -e POSTGRES_PASSWORD=default \
-  -e POSTGRES_PORT=5435 \
   -e PGDATA=/tmp \
   -v ./data:/tmp \
   postgres:15.8-bookworm
@@ -42,7 +41,7 @@ docker run -d --rm \
   -e POSTGRES_PORT=5432 \
   -e POSTGRES_HOST=localhost \
   -e CORS_ALLOWED_ORIGINS=http://localhost:5000 \
-  ghcr.io/ricardo-campos-org/react-typescript-todolist/java-api:50
+  server
 ```
   
 ## Client
@@ -52,7 +51,7 @@ The Web App frontend client
 ```sh
 docker run -d -p 80:5000 --rm \
   --name client \
-  -e VITE_BUILD=client:50 \
+  -e VITE_BUILD=client:nightly \
   -e VITE_BACKEND_SERVER=http://localhost:8585 \
-  ghcr.io/ricardo-campos-org/react-typescript-todolist/client:50
+  client
 ```
